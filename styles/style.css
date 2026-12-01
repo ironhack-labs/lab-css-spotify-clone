@@ -6,3 +6,116 @@ Green: #00B172
 White: #FFF
 
 */
+.container{
+  width: 904px;
+  margin: 0 auto ;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+        width: 140px;
+    height: 40px;
+}
+.navigation ul li{
+    list-style-type: none;
+    display: inline-block;
+    margin: 0 7px;
+}
+.navigation ul li a{
+        text-decoration: none;
+    color: #727272;
+}
+.bg-section {
+    background-image: url("../images/landing.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.bg-section h1 {
+    font-size: 60px;
+        margin-bottom: 0px;
+}
+
+.bg-section p {
+    font-size: 24px;
+    max-width: 650px;
+    line-height: 1.5;
+}
+.about-us h1{
+    text-align: center;
+    color: black;
+    /* text-decoration: underline;
+    text-decoration-color: #1ab16a; */
+}
+.about-us-box{
+        display: flex;
+    gap: 15px;
+    justify-content: space-evenly;
+    
+    padding: 50px 30px;
+}
+.about-us-block{
+    text-align: center;
+
+    width: 50%;
+    padding: 10px;
+}
+.about-us-block img{
+    width: 100px;
+
+}
+.about-us-block h3{
+    color:#00B172
+}
+.about-us-block p{
+        width: 75%;
+    margin: 0 auto;
+}
+.discover{
+    background-color: #00B172;
+    margin: 0px 15px;
+    display: flex;
+    padding: 50px 60px;
+}
+.discover-left{
+    color: #fff;
+}
+.discover-left .info{
+        display: flex;
+    align-items: center;
+    gap: 5rem;
+}
+.discover-left .info .info-sub-text{
+       width: 53%;
+}
+.discover-left .info .info-sub-text h5{
+    font-size: 20px;
+}
+.discover-left .info-image img{
+    width: 80px;
+    height: 80px;
+}
+.discover-right img {
+    width: 213px;
+    height: 380px;
+}
+.discover-left-header h2{
+    display: inline;
+    margin-bottom: 0;
+}
+.line-bottom{
+        width: 53%;
+    height: 5px;
+    background: white;
+}
