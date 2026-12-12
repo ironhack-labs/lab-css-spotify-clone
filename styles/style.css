@@ -1,8 +1,317 @@
+
 /*
 Colors:
-
-Text: 1A1A1A
+Text: #1A1A1A
 Green: #00B172
 White: #FFF
-
 */
+
+
+/* GENERAL STYLES */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1A1A1A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* ITERATION 1: NAVBAR */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: #FFFFFF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 1000;
+}
+
+.logo img {
+  width: 180px;
+  height: auto;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #1A1A1A;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #00B172;
+}
+
+
+/* ITERATION 2: HERO SECTION */
+
+.hero {
+  width: 100%;
+  height: 650px;
+  margin-top: 80px;
+
+  background-image: url("../images/landing.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.hero-content {
+  max-width: 850px;
+  color: #FFFFFF;
+}
+
+.hero-content h1 {
+  font-size: 65px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.hero-content p {
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+
+/* ITERATION 3: WHAT IS ON SPOTIFY */
+
+.spotify-section {
+  background-color: #FFFFFF;
+  padding: 70px 40px;
+  text-align: center;
+}
+
+.spotify-section h2 {
+  font-size: 32px;
+  margin-bottom: 60px;
+
+  text-decoration: underline;
+  text-decoration-color: #00B172;
+  text-underline-offset: 12px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.feature {
+  flex: 1;
+  text-align: center;
+  padding: 15px;
+}
+
+.feature-icon {
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.feature-icon img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.feature h3 {
+  color: #00B172;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.feature p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+
+/* ITERATION 4: GREEN SECTION */
+
+.green-section {
+  position: relative;
+  background-color: #00B172;
+  color: #FFFFFF;
+  padding: 70px 80px;
+  min-height: 650px;
+  overflow: hidden;
+}
+
+.green-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 60px;
+}
+
+.green-text {
+  flex: 1;
+}
+
+.green-text h2 {
+  font-size: 32px;
+  margin-bottom: 55px;
+  text-decoration: underline;
+  text-underline-offset: 10px;
+}
+
+.description {
+  margin-bottom: 35px;
+  max-width: 450px;
+}
+
+.description h3 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.description p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+
+/* WHITE SPOTIFY LOGO IN GREEN SECTION */
+
+.green-logo {
+  position: absolute;
+  width: 65px;
+  height: auto;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+
+/* SPOTIFY APP IMAGE */
+
+.player {
+  width: 350px;
+  flex-shrink: 0;
+}
+
+.player img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* FOOTER */
+
+footer {
+  background-color: #FFFFFF;
+  padding: 25px;
+  text-align: center;
+  color: #1A1A1A;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+  .navbar {
+    padding: 0 15px;
+    height: 70px;
+  }
+
+  .logo img {
+    width: 120px;
+  }
+
+  .navbar ul {
+    gap: 12px;
+  }
+
+  .navbar ul li a {
+    font-size: 12px;
+  }
+
+  .hero {
+    margin-top: 70px;
+    height: 500px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .hero-content p {
+    font-size: 18px;
+  }
+
+  .features {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature {
+    width: 100%;
+  }
+
+  .green-section {
+    padding: 50px 25px;
+  }
+
+  .green-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .green-text h2 {
+    font-size: 27px;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .player {
+    width: 260px;
+  }
+
+  .green-logo {
+    width: 45px;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+}
